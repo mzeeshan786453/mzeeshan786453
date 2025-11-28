@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**mzeeshan786453/mzeeshan786453** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m Muhammad Zeeshan 👋
 
-Here are some ideas to get you started:
+I am a Data Analyst skilled in Python, SQL, Power BI, and Machine Learning.
+I work on data cleaning, EDA, visualization, and building predictive models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 Current Projects
+
+Customer Churn Prediction
+
+Dynamic Dashboard for personal Finance
+
+📊 Skills
+
+Python (Pandas, NumPy, Matplotlib, Scikit-learn)
+
+SQL / Databases
+
+Power BI / Dashboarding
+
+Data Cleaning & Insights
+
+Machine Learning (Basics)
+
+📫 Contact
+
+mzeeshan.786453@gmail.com
